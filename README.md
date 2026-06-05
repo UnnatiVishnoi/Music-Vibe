@@ -1,72 +1,122 @@
-# Welcome to your Lovable project
+# Music Vibe
 
-## Project info
+Music Vibe is a smart music recommendation web application that helps users discover the perfect songs based on their current mood and local weather conditions. By combining emotional preferences with real-time weather data, the platform creates personalized playlists that match the user's vibe.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Features
 
-## How can I edit this code?
+🎵 Mood-Based Music Recommendations
 
-There are several ways of editing your application.
+* Select your current mood (Happy, Sad, Relaxed, Energetic, Romantic, Focused, etc.)
+* Get curated song recommendations instantly
 
-**Use Lovable**
+🌦 Weather-Based Music Suggestions
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+* Detect current weather conditions
+* Recommend songs that complement rainy, sunny, cloudy, snowy, or windy weather
 
-Changes made via Lovable will be committed automatically to this repo.
+🤖 Smart Recommendation Engine
 
-**Use your preferred IDE**
+* Combines mood and weather inputs
+* Generates personalized music suggestions
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+🎧 Personalized Experience
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+* Dynamic playlists
+* Easy song discovery
+* User-friendly interface
 
-Follow these steps:
+🌙 Modern UI
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+* Responsive design
+* Dark Mode and Light Mode support
+* Smooth animations and transitions
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Tech Stack
 
-# Step 3: Install the necessary dependencies.
-npm i
+### Frontend
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+* React
+* TypeScript
+* Vite
+* Tailwind CSS
+* shadcn/ui
+
+### APIs
+
+* Weather API
+* Music Recommendation API
+
+## Installation
+
+### Clone the Repository
+
+```bash
+git clone <repository-url>
+cd music-vibe
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Run Development Server
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+### Build for Production
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+npm run build
+```
 
-**Use GitHub Codespaces**
+## Project Structure
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```text
+src/
+├── components/
+├── pages/
+├── hooks/
+├── services/
+├── utils/
+├── assets/
+├── App.tsx
+└── main.tsx
+```
 
-## What technologies are used for this project?
+## How It Works
 
-This project is built with:
+1. User selects a mood.
+2. Current weather data is fetched.
+3. The recommendation engine analyzes both inputs.
+4. Personalized music suggestions are generated.
+5. Users discover songs that match their vibe.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Future Enhancements
 
-## How can I deploy this project?
+* Spotify Integration
+* Apple Music Integration
+* AI Mood Detection from Text
+* Playlist Generation
+* User Accounts and Favorites
+* Music Analytics Dashboard
+* Social Sharing Features
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## Screenshots
 
-## Can I connect a custom domain to my Lovable project?
+Add screenshots of your application here.
 
-Yes, you can!
+## License
+
+This project is intended for educational and personal use.
+
+## Author
+
+Developed by Unnati Vishnoi.
+
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
